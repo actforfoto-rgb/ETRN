@@ -1,6 +1,66 @@
 {
   "updated_from_research": true,
   "crypto_perp": {
+    "OP|GATE|HTX": {
+      "base": "OP",
+      "venue_a": "GATE",
+      "venue_b": "HTX",
+      "entry_z": 2.5,
+      "train_score": 6.877241430422905,
+      "holdout": {
+        "n": 7,
+        "positive_pct": 57.142857142857146,
+        "median_net_bps": 2.2785166305465907,
+        "mean_net_bps": 35.62373757055449,
+        "aggregate_net_bps": 249.3661629938814,
+        "worst_net_bps": -2.1202968635565043,
+        "best_net_bps": 149.61984027857358
+      },
+      "stress10_pass": false,
+      "stress10_median_proxy_bps": -7.721483369453409,
+      "stress10_aggregate_proxy_bps": 179.3661629938814,
+      "status": "VALIDATED_SHADOW"
+    },
+    "OP|HTX|MEXC": {
+      "base": "OP",
+      "venue_a": "HTX",
+      "venue_b": "MEXC",
+      "entry_z": 2.0,
+      "train_score": 8.391283328175506,
+      "holdout": {
+        "n": 5,
+        "positive_pct": 80.0,
+        "median_net_bps": 31.4930663572475,
+        "mean_net_bps": 48.82598132978114,
+        "aggregate_net_bps": 244.12990664890572,
+        "worst_net_bps": -8.914205365899903,
+        "best_net_bps": 141.99409076876316
+      },
+      "stress10_pass": true,
+      "stress10_median_proxy_bps": 21.4930663572475,
+      "stress10_aggregate_proxy_bps": 194.12990664890572,
+      "status": "VALIDATED_STRESS10"
+    },
+    "OP|BITGET|HTX": {
+      "base": "OP",
+      "venue_a": "BITGET",
+      "venue_b": "HTX",
+      "entry_z": 2.5,
+      "train_score": 10.353067294848366,
+      "holdout": {
+        "n": 6,
+        "positive_pct": 83.33333333333333,
+        "median_net_bps": 9.047479626958205,
+        "mean_net_bps": 39.94422150321149,
+        "aggregate_net_bps": 239.6653290192689,
+        "worst_net_bps": -0.3001961313362216,
+        "best_net_bps": 134.62860935944312
+      },
+      "stress10_pass": false,
+      "stress10_median_proxy_bps": -0.9525203730417946,
+      "stress10_aggregate_proxy_bps": 179.6653290192689,
+      "status": "VALIDATED_SHADOW"
+    },
     "APT|HTX|OKX": {
       "base": "APT",
       "venue_a": "HTX",
@@ -8,17 +68,17 @@
       "entry_z": 2.0,
       "train_score": 44.96800555654595,
       "holdout": {
-        "n": 6,
+        "n": 7,
         "positive_pct": 100.0,
-        "median_net_bps": 26.301111013411948,
-        "mean_net_bps": 25.094112851698032,
-        "aggregate_net_bps": 150.5646771101882,
+        "median_net_bps": 35.2574200299254,
+        "mean_net_bps": 30.480037551882578,
+        "aggregate_net_bps": 213.36026286317804,
         "worst_net_bps": 5.1952280661564885,
-        "best_net_bps": 43.87700153861853
+        "best_net_bps": 62.79558575298985
       },
       "stress10_pass": true,
-      "stress10_median_proxy_bps": 16.301111013411948,
-      "stress10_aggregate_proxy_bps": 90.5646771101882,
+      "stress10_median_proxy_bps": 25.2574200299254,
+      "stress10_aggregate_proxy_bps": 143.36026286317804,
       "status": "VALIDATED_STRESS10"
     },
     "APT|HTX|MEXC": {
@@ -28,17 +88,77 @@
       "entry_z": 2.5,
       "train_score": 10.30562692757672,
       "holdout": {
-        "n": 5,
-        "positive_pct": 80.0,
-        "median_net_bps": 28.904659638659766,
-        "mean_net_bps": 23.09724701556373,
-        "aggregate_net_bps": 115.48623507781866,
+        "n": 6,
+        "positive_pct": 83.33333333333333,
+        "median_net_bps": 33.46481968440154,
+        "mean_net_bps": 28.218489251163504,
+        "aggregate_net_bps": 169.31093550698102,
         "worst_net_bps": -1.2167669451425809,
-        "best_net_bps": 44.91893953470364
+        "best_net_bps": 53.82470042916235
       },
       "stress10_pass": true,
-      "stress10_median_proxy_bps": 18.904659638659766,
-      "stress10_aggregate_proxy_bps": 65.48623507781866,
+      "stress10_median_proxy_bps": 23.46481968440154,
+      "stress10_aggregate_proxy_bps": 109.31093550698102,
+      "status": "VALIDATED_STRESS10"
+    },
+    "OP|HTX|OKX": {
+      "base": "OP",
+      "venue_a": "HTX",
+      "venue_b": "OKX",
+      "entry_z": 3.0,
+      "train_score": 21.64069346664771,
+      "holdout": {
+        "n": 3,
+        "positive_pct": 66.66666666666667,
+        "median_net_bps": 8.593456977791703,
+        "mean_net_bps": 50.19009096573685,
+        "aggregate_net_bps": 150.57027289721054,
+        "worst_net_bps": -2.768676556907465,
+        "best_net_bps": 144.74549247632632
+      },
+      "stress10_pass": false,
+      "stress10_median_proxy_bps": -1.4065430222082966,
+      "stress10_aggregate_proxy_bps": 120.57027289721054,
+      "status": "VALIDATED_SHADOW"
+    },
+    "APT|GATE|HTX": {
+      "base": "APT",
+      "venue_a": "GATE",
+      "venue_b": "HTX",
+      "entry_z": 3.0,
+      "train_score": 65.52585135467821,
+      "holdout": {
+        "n": 3,
+        "positive_pct": 100.0,
+        "median_net_bps": 49.4272080854812,
+        "mean_net_bps": 47.98084159656408,
+        "aggregate_net_bps": 143.94252478969224,
+        "worst_net_bps": 37.68620017045079,
+        "best_net_bps": 56.82911653376024
+      },
+      "stress10_pass": true,
+      "stress10_median_proxy_bps": 39.4272080854812,
+      "stress10_aggregate_proxy_bps": 113.94252478969224,
+      "status": "VALIDATED_STRESS10"
+    },
+    "APT|BITGET|HTX": {
+      "base": "APT",
+      "venue_a": "BITGET",
+      "venue_b": "HTX",
+      "entry_z": 3.0,
+      "train_score": 35.58005328909624,
+      "holdout": {
+        "n": 4,
+        "positive_pct": 100.0,
+        "median_net_bps": 38.80102379135966,
+        "mean_net_bps": 35.91500668504718,
+        "aggregate_net_bps": 143.66002674018873,
+        "worst_net_bps": 11.216517005661313,
+        "best_net_bps": 54.8414621518081
+      },
+      "stress10_pass": true,
+      "stress10_median_proxy_bps": 28.80102379135966,
+      "stress10_aggregate_proxy_bps": 103.66002674018873,
       "status": "VALIDATED_STRESS10"
     },
     "ICP|GATE|HTX": {
@@ -59,46 +179,6 @@
       "stress10_pass": true,
       "stress10_median_proxy_bps": 1.1739440300289345,
       "stress10_aggregate_proxy_bps": 38.86441204681417,
-      "status": "VALIDATED_STRESS10"
-    },
-    "APT|BITGET|HTX": {
-      "base": "APT",
-      "venue_a": "BITGET",
-      "venue_b": "HTX",
-      "entry_z": 3.0,
-      "train_score": 35.58005328909624,
-      "holdout": {
-        "n": 3,
-        "positive_pct": 100.0,
-        "median_net_bps": 27.30868873770856,
-        "mean_net_bps": 29.60618819612688,
-        "aggregate_net_bps": 88.81856458838064,
-        "worst_net_bps": 11.216517005661313,
-        "best_net_bps": 50.29335884501076
-      },
-      "stress10_pass": true,
-      "stress10_median_proxy_bps": 17.30868873770856,
-      "stress10_aggregate_proxy_bps": 58.81856458838064,
-      "status": "VALIDATED_STRESS10"
-    },
-    "APT|GATE|HTX": {
-      "base": "APT",
-      "venue_a": "GATE",
-      "venue_b": "HTX",
-      "entry_z": 3.0,
-      "train_score": 65.52585135467821,
-      "holdout": {
-        "n": 2,
-        "positive_pct": 100.0,
-        "median_net_bps": 43.55670412796599,
-        "mean_net_bps": 43.55670412796599,
-        "aggregate_net_bps": 87.11340825593199,
-        "worst_net_bps": 37.68620017045079,
-        "best_net_bps": 49.4272080854812
-      },
-      "stress10_pass": true,
-      "stress10_median_proxy_bps": 33.55670412796599,
-      "stress10_aggregate_proxy_bps": 67.11340825593199,
       "status": "VALIDATED_STRESS10"
     },
     "WIF|GATE|HTX": {
@@ -141,98 +221,18 @@
       "stress10_aggregate_proxy_bps": 17.606150918540635,
       "status": "VALIDATED_STRESS10"
     },
-    "OP|HTX|MEXC": {
-      "base": "OP",
-      "venue_a": "HTX",
-      "venue_b": "MEXC",
-      "entry_z": 2.0,
-      "train_score": 8.391283328175506,
-      "holdout": {
-        "n": 3,
-        "positive_pct": 66.66666666666667,
-        "median_net_bps": 0.195811195085966,
-        "mean_net_bps": 7.591557395477854,
-        "aggregate_net_bps": 22.774672186433563,
-        "worst_net_bps": -8.914205365899903,
-        "best_net_bps": 31.4930663572475
-      },
-      "stress10_pass": false,
-      "stress10_median_proxy_bps": -9.804188804914034,
-      "stress10_aggregate_proxy_bps": -7.225327813566437,
-      "status": "VALIDATED_SHADOW"
-    },
-    "HBAR|GATE|HTX": {
-      "base": "HBAR",
-      "venue_a": "GATE",
-      "venue_b": "HTX",
-      "entry_z": 2.0,
-      "train_score": 3.7626934660865645,
-      "holdout": {
-        "n": 2,
-        "positive_pct": 100.0,
-        "median_net_bps": 10.139071740919906,
-        "mean_net_bps": 10.139071740919906,
-        "aggregate_net_bps": 20.278143481839813,
-        "worst_net_bps": 8.498385820492807,
-        "best_net_bps": 11.779757661347006
-      },
-      "stress10_pass": true,
-      "stress10_median_proxy_bps": 0.13907174091990626,
-      "stress10_aggregate_proxy_bps": 0.2781434818398125,
-      "status": "VALIDATED_STRESS10"
-    },
-    "OP|BITGET|HTX": {
-      "base": "OP",
-      "venue_a": "BITGET",
-      "venue_b": "HTX",
-      "entry_z": 2.5,
-      "train_score": 10.353067294848366,
-      "holdout": {
-        "n": 4,
-        "positive_pct": 75.0,
-        "median_net_bps": 2.477176157921452,
-        "mean_net_bps": 4.987433821428106,
-        "aggregate_net_bps": 19.949735285712425,
-        "worst_net_bps": -0.3001961313362216,
-        "best_net_bps": 15.295579101205742
-      },
-      "stress10_pass": false,
-      "stress10_median_proxy_bps": -7.522823842078548,
-      "stress10_aggregate_proxy_bps": -20.050264714287575,
-      "status": "VALIDATED_SHADOW"
-    },
-    "OP|HTX|OKX": {
-      "base": "OP",
-      "venue_a": "HTX",
-      "venue_b": "OKX",
-      "entry_z": 3.0,
-      "train_score": 21.64069346664771,
-      "holdout": {
-        "n": 2,
-        "positive_pct": 50.0,
-        "median_net_bps": 2.912390210442119,
-        "mean_net_bps": 2.912390210442119,
-        "aggregate_net_bps": 5.824780420884238,
-        "worst_net_bps": -2.768676556907465,
-        "best_net_bps": 8.593456977791703
-      },
-      "stress10_pass": false,
-      "stress10_median_proxy_bps": -7.087609789557881,
-      "stress10_aggregate_proxy_bps": -14.175219579115762,
-      "status": "VALIDATED_SHADOW"
-    },
     "OP|BITGET|GATE": {
       "base": "OP",
       "venue_a": "BITGET",
       "venue_b": "GATE",
       "entry_z": 2.0,
-      "train_score": 9.185496801181767,
+      "train_score": 6.198473056100667,
       "train": {
-        "n": 7,
-        "positive_pct": 85.71428571428571,
-        "median_net_bps": 4.050423367417711,
-        "mean_net_bps": 3.708414268471666,
-        "aggregate_net_bps": 25.95889987930166,
+        "n": 6,
+        "positive_pct": 83.33333333333333,
+        "median_net_bps": 3.036619234367297,
+        "mean_net_bps": 3.561740268942731,
+        "aggregate_net_bps": 21.370441613656386,
         "worst_net_bps": -4.698630328679979,
         "best_net_bps": 10.796030688647907
       },
@@ -286,13 +286,13 @@
       "venue_a": "BITGET",
       "venue_b": "OKX",
       "entry_z": 2.0,
-      "train_score": 11.116853603250767,
+      "train_score": 11.851347036859806,
       "train": {
-        "n": 5,
+        "n": 4,
         "positive_pct": 100.0,
-        "median_net_bps": 4.971608070556439,
-        "mean_net_bps": 6.45148705418544,
-        "aggregate_net_bps": 32.2574352709272,
+        "median_net_bps": 5.925673518429903,
+        "mean_net_bps": 6.821456800092691,
+        "aggregate_net_bps": 27.285827200370765,
         "worst_net_bps": 1.8201234472481644,
         "best_net_bps": 13.614356716262794
       },
@@ -348,19 +348,19 @@
       "venue_a": "BITGET",
       "venue_b": "HTX",
       "entry_z": 2.5,
-      "train_score": 297.60315594683715,
+      "train_score": 312.4230739588378,
       "holdout": {
         "n": 7,
         "positive_pct": 100.0,
         "median_net_bps": 461.11098994971064,
-        "mean_net_bps": 405.50965037782,
-        "aggregate_net_bps": 2838.56755264474,
+        "mean_net_bps": 377.84144163763506,
+        "aggregate_net_bps": 2644.8900914634455,
         "worst_net_bps": 150.17748292221074,
         "best_net_bps": 586.7862325742661
       },
       "stress10_pass": true,
       "stress10_median_proxy_bps": 451.11098994971064,
-      "stress10_aggregate_proxy_bps": 2768.56755264474,
+      "stress10_aggregate_proxy_bps": 2574.8900914634455,
       "status": "VALIDATED_STRESS10"
     },
     "HBAR|GATE|HTX": {
@@ -368,67 +368,27 @@
       "venue_a": "GATE",
       "venue_b": "HTX",
       "entry_z": 2.5,
-      "train_score": 304.1604047387801,
+      "train_score": 324.16525435982055,
       "holdout": {
         "n": 7,
         "positive_pct": 100.0,
         "median_net_bps": 427.1465890084974,
-        "mean_net_bps": 403.6768145293523,
-        "aggregate_net_bps": 2825.7377017054664,
+        "mean_net_bps": 376.65449020509,
+        "aggregate_net_bps": 2636.58143143563,
         "worst_net_bps": 148.1687123572944,
         "best_net_bps": 586.8591837762355
       },
       "stress10_pass": true,
       "stress10_median_proxy_bps": 417.1465890084974,
-      "stress10_aggregate_proxy_bps": 2755.7377017054664,
-      "status": "VALIDATED_STRESS10"
-    },
-    "APT|GATE|HTX": {
-      "base": "APT",
-      "venue_a": "GATE",
-      "venue_b": "HTX",
-      "entry_z": 3.0,
-      "train_score": 718.7415554296109,
-      "holdout": {
-        "n": 5,
-        "positive_pct": 100.0,
-        "median_net_bps": 186.31913328861654,
-        "mean_net_bps": 331.7272666114389,
-        "aggregate_net_bps": 1658.6363330571944,
-        "worst_net_bps": 67.5626299185466,
-        "best_net_bps": 654.9938221520885
-      },
-      "stress10_pass": true,
-      "stress10_median_proxy_bps": 176.31913328861654,
-      "stress10_aggregate_proxy_bps": 1608.6363330571944,
-      "status": "VALIDATED_STRESS10"
-    },
-    "WIF|GATE|HTX": {
-      "base": "WIF",
-      "venue_a": "GATE",
-      "venue_b": "HTX",
-      "entry_z": 2.5,
-      "train_score": 940.0034718082564,
-      "holdout": {
-        "n": 6,
-        "positive_pct": 83.33333333333333,
-        "median_net_bps": 304.4959894825844,
-        "mean_net_bps": 272.6452751285235,
-        "aggregate_net_bps": 1635.871650771141,
-        "worst_net_bps": -312.1099585062243,
-        "best_net_bps": 621.5653934477455
-      },
-      "stress10_pass": true,
-      "stress10_median_proxy_bps": 294.4959894825844,
-      "stress10_aggregate_proxy_bps": 1575.871650771141,
+      "stress10_aggregate_proxy_bps": 2566.58143143563,
       "status": "VALIDATED_STRESS10"
     },
     "WIF|BITGET|HTX": {
       "base": "WIF",
       "venue_a": "BITGET",
       "venue_b": "HTX",
-      "entry_z": 2.5,
-      "train_score": 866.395356110987,
+      "entry_z": 2.0,
+      "train_score": 869.0079102228084,
       "holdout": {
         "n": 6,
         "positive_pct": 83.33333333333333,
@@ -443,24 +403,64 @@
       "stress10_aggregate_proxy_bps": 1566.991429026988,
       "status": "VALIDATED_STRESS10"
     },
+    "WIF|GATE|HTX": {
+      "base": "WIF",
+      "venue_a": "GATE",
+      "venue_b": "HTX",
+      "entry_z": 3.0,
+      "train_score": 937.1003387017396,
+      "holdout": {
+        "n": 5,
+        "positive_pct": 80.0,
+        "median_net_bps": 370.90718443451294,
+        "mean_net_bps": 285.3679285128633,
+        "aggregate_net_bps": 1426.8396425643164,
+        "worst_net_bps": -312.1099585062243,
+        "best_net_bps": 621.5653934477455
+      },
+      "stress10_pass": true,
+      "stress10_median_proxy_bps": 360.90718443451294,
+      "stress10_aggregate_proxy_bps": 1376.8396425643164,
+      "status": "VALIDATED_STRESS10"
+    },
+    "APT|GATE|HTX": {
+      "base": "APT",
+      "venue_a": "GATE",
+      "venue_b": "HTX",
+      "entry_z": 3.0,
+      "train_score": 810.0175359902142,
+      "holdout": {
+        "n": 5,
+        "positive_pct": 100.0,
+        "median_net_bps": 139.60921752067475,
+        "mean_net_bps": 218.91478710632623,
+        "aggregate_net_bps": 1094.5739355316312,
+        "worst_net_bps": 67.5626299185466,
+        "best_net_bps": 610.151530177268
+      },
+      "stress10_pass": true,
+      "stress10_median_proxy_bps": 129.60921752067475,
+      "stress10_aggregate_proxy_bps": 1044.5739355316312,
+      "status": "VALIDATED_STRESS10"
+    },
     "APT|BITGET|HTX": {
       "base": "APT",
       "venue_a": "BITGET",
       "venue_b": "HTX",
       "entry_z": 3.0,
-      "train_score": 666.5962732919198,
+      "train_score": 877.1318042548529,
       "holdout": {
         "n": 4,
         "positive_pct": 100.0,
-        "median_net_bps": 392.29138809198145,
-        "mean_net_bps": 376.3301813862318,
-        "aggregate_net_bps": 1505.3207255449272,
-        "worst_net_bps": 81.57526177351932,
-        "best_net_bps": 639.162687587445
+        "median_net_bps": 122.5706933782616,
+        "mean_net_bps": 233.33438170485132,
+        "aggregate_net_bps": 933.3375268194053,
+        "worst_net_bps": 67.17948886192309,
+        "best_net_bps": 621.016651200959
       },
       "stress10_pass": true,
-      "stress10_median_proxy_bps": 382.29138809198145,
-      "stress10_aggregate_proxy_bps": 1465.3207255449272,
+      "stress10_median_proxy_bps": 112.5706933782616,
+      "stress10_aggregate_proxy_bps": 893.3375268194053,
       "status": "VALIDATED_STRESS10"
     },
     "ICP|GATE|HTX": {
@@ -468,19 +468,19 @@
       "venue_a": "GATE",
       "venue_b": "HTX",
       "entry_z": 2.0,
-      "train_score": 196.34855728014975,
+      "train_score": 192.08504293840812,
       "holdout": {
-        "n": 10,
-        "positive_pct": 90.0,
-        "median_net_bps": 14.451354583558341,
-        "mean_net_bps": 21.831557081123776,
-        "aggregate_net_bps": 218.31557081123776,
+        "n": 9,
+        "positive_pct": 88.88888888888889,
+        "median_net_bps": 16.330338685634445,
+        "mean_net_bps": 24.032644225569076,
+        "aggregate_net_bps": 216.29379803012168,
         "worst_net_bps": -4.842792344286806,
         "best_net_bps": 78.87017099430122
       },
       "stress10_pass": true,
-      "stress10_median_proxy_bps": 4.4513545835583415,
-      "stress10_aggregate_proxy_bps": 118.31557081123776,
+      "stress10_median_proxy_bps": 6.330338685634445,
+      "stress10_aggregate_proxy_bps": 126.29379803012168,
       "status": "VALIDATED_STRESS10"
     },
     "ICP|BITGET|HTX": {
@@ -490,73 +490,41 @@
       "entry_z": 2.0,
       "train_score": 164.43802694806803,
       "holdout": {
-        "n": 11,
-        "positive_pct": 63.63636363636363,
-        "median_net_bps": 9.547874580652604,
-        "mean_net_bps": 10.845485005584111,
-        "aggregate_net_bps": 119.30033506142522,
+        "n": 9,
+        "positive_pct": 55.55555555555556,
+        "median_net_bps": 11.954588707199733,
+        "mean_net_bps": 11.653423466413166,
+        "aggregate_net_bps": 104.8808111977185,
         "worst_net_bps": -20.830125679031696,
         "best_net_bps": 49.3324287652635
       },
-      "stress10_pass": false,
-      "stress10_median_proxy_bps": -0.4521254193473965,
-      "stress10_aggregate_proxy_bps": 9.300335061425216,
-      "status": "VALIDATED_SHADOW"
+      "stress10_pass": true,
+      "stress10_median_proxy_bps": 1.9545887071997328,
+      "stress10_aggregate_proxy_bps": 14.8808111977185,
+      "status": "VALIDATED_STRESS10"
     },
     "DOT|GATE|HTX": {
       "base": "DOT",
       "venue_a": "GATE",
       "venue_b": "HTX",
       "entry_z": 3.0,
-      "train_score": 136.8296639205313,
+      "train_score": 134.58913659667186,
       "holdout": {
-        "n": 3,
-        "positive_pct": 100.0,
-        "median_net_bps": 23.88513952573163,
-        "mean_net_bps": 22.54933069738354,
-        "aggregate_net_bps": 67.64799209215062,
-        "worst_net_bps": 11.952070168525452,
+        "n": 4,
+        "positive_pct": 75.0,
+        "median_net_bps": 17.91860484712854,
+        "mean_net_bps": 14.104880505623976,
+        "aggregate_net_bps": 56.419522022495904,
+        "worst_net_bps": -11.228470069654712,
         "best_net_bps": 31.810782397893533
       },
       "stress10_pass": true,
-      "stress10_median_proxy_bps": 13.885139525731631,
-      "stress10_aggregate_proxy_bps": 37.647992092150616,
+      "stress10_median_proxy_bps": 7.918604847128542,
+      "stress10_aggregate_proxy_bps": 16.419522022495904,
       "status": "VALIDATED_STRESS10"
     }
   },
   "crypto_spot_rejected_operational": {
-    "OP|HTX|MEXC": {
-      "base": "OP",
-      "venue_a": "HTX",
-      "venue_b": "MEXC",
-      "entry_z": 2.5,
-      "holdout": {
-        "n": 6,
-        "positive_pct": 100.0,
-        "median_net_bps": 424.2220760330878,
-        "mean_net_bps": 517.2057795440896,
-        "aggregate_net_bps": 3103.234677264538,
-        "worst_net_bps": 104.87287576709741,
-        "best_net_bps": 1272.0561955288772
-      },
-      "status": "REJECTED_TRANSFER_OR_IDENTITY_GATE"
-    },
-    "OP|BITGET|HTX": {
-      "base": "OP",
-      "venue_a": "BITGET",
-      "venue_b": "HTX",
-      "entry_z": 2.5,
-      "holdout": {
-        "n": 6,
-        "positive_pct": 100.0,
-        "median_net_bps": 445.1880346482101,
-        "mean_net_bps": 514.127328160046,
-        "aggregate_net_bps": 3084.7639689602756,
-        "worst_net_bps": 96.52006420545695,
-        "best_net_bps": 1266.7973555582596
-      },
-      "status": "REJECTED_TRANSFER_OR_IDENTITY_GATE"
-    },
     "OP|HTX|OKX": {
       "base": "OP",
       "venue_a": "HTX",
@@ -573,6 +541,54 @@
       },
       "status": "REJECTED_TRANSFER_OR_IDENTITY_GATE"
     },
+    "OP|HTX|MEXC": {
+      "base": "OP",
+      "venue_a": "HTX",
+      "venue_b": "MEXC",
+      "entry_z": 2.5,
+      "holdout": {
+        "n": 6,
+        "positive_pct": 100.0,
+        "median_net_bps": 420.44513030406733,
+        "mean_net_bps": 499.0162386525082,
+        "aggregate_net_bps": 2994.097431915049,
+        "worst_net_bps": 104.87287576709741,
+        "best_net_bps": 1272.0561955288772
+      },
+      "status": "REJECTED_TRANSFER_OR_IDENTITY_GATE"
+    },
+    "OP|BITGET|HTX": {
+      "base": "OP",
+      "venue_a": "BITGET",
+      "venue_b": "HTX",
+      "entry_z": 2.5,
+      "holdout": {
+        "n": 6,
+        "positive_pct": 100.0,
+        "median_net_bps": 400.7728080769151,
+        "mean_net_bps": 492.38908385038667,
+        "aggregate_net_bps": 2954.33450310232,
+        "worst_net_bps": 96.52006420545695,
+        "best_net_bps": 1266.7973555582596
+      },
+      "status": "REJECTED_TRANSFER_OR_IDENTITY_GATE"
+    },
+    "HBAR|HTX|MEXC": {
+      "base": "HBAR",
+      "venue_a": "HTX",
+      "venue_b": "MEXC",
+      "entry_z": 2.5,
+      "holdout": {
+        "n": 6,
+        "positive_pct": 100.0,
+        "median_net_bps": 374.61617828976273,
+        "mean_net_bps": 380.61505059301345,
+        "aggregate_net_bps": 2283.690303558081,
+        "worst_net_bps": 156.04687015838886,
+        "best_net_bps": 608.244476122594
+      },
+      "status": "REJECTED_TRANSFER_OR_IDENTITY_GATE"
+    },
     "OP|GATE|HTX": {
       "base": "OP",
       "venue_a": "GATE",
@@ -582,74 +598,10 @@
         "n": 8,
         "positive_pct": 100.0,
         "median_net_bps": 312.4615374928379,
-        "mean_net_bps": 373.4332537631121,
-        "aggregate_net_bps": 2987.4660301048966,
+        "mean_net_bps": 270.6293910946475,
+        "aggregate_net_bps": 2165.03512875718,
         "worst_net_bps": 32.100402471064115,
-        "best_net_bps": 1157.6793564426684
-      },
-      "status": "REJECTED_TRANSFER_OR_IDENTITY_GATE"
-    },
-    "APT|HTX|OKX": {
-      "base": "APT",
-      "venue_a": "HTX",
-      "venue_b": "OKX",
-      "entry_z": 2.0,
-      "holdout": {
-        "n": 9,
-        "positive_pct": 100.0,
-        "median_net_bps": 113.91769732467856,
-        "mean_net_bps": 247.01658735925852,
-        "aggregate_net_bps": 2223.1492862333266,
-        "worst_net_bps": 36.373913998698995,
-        "best_net_bps": 636.404295678356
-      },
-      "status": "REJECTED_TRANSFER_OR_IDENTITY_GATE"
-    },
-    "APT|HTX|MEXC": {
-      "base": "APT",
-      "venue_a": "HTX",
-      "venue_b": "MEXC",
-      "entry_z": 2.5,
-      "holdout": {
-        "n": 6,
-        "positive_pct": 100.0,
-        "median_net_bps": 318.88734848084346,
-        "mean_net_bps": 335.44904757009084,
-        "aggregate_net_bps": 2012.694285420545,
-        "worst_net_bps": 88.6399535045706,
-        "best_net_bps": 633.2646844501926
-      },
-      "status": "REJECTED_TRANSFER_OR_IDENTITY_GATE"
-    },
-    "HBAR|HTX|MEXC": {
-      "base": "HBAR",
-      "venue_a": "HTX",
-      "venue_b": "MEXC",
-      "entry_z": 3.0,
-      "holdout": {
-        "n": 5,
-        "positive_pct": 100.0,
-        "median_net_bps": 401.5441722829232,
-        "mean_net_bps": 377.6809979494278,
-        "aggregate_net_bps": 1888.404989747139,
-        "worst_net_bps": 156.04687015838886,
-        "best_net_bps": 608.244476122594
-      },
-      "status": "REJECTED_TRANSFER_OR_IDENTITY_GATE"
-    },
-    "HBAR|HTX|OKX": {
-      "base": "HBAR",
-      "venue_a": "HTX",
-      "venue_b": "OKX",
-      "entry_z": 3.0,
-      "holdout": {
-        "n": 5,
-        "positive_pct": 100.0,
-        "median_net_bps": 391.53729248765194,
-        "mean_net_bps": 358.10262942423384,
-        "aggregate_net_bps": 1790.5131471211691,
-        "worst_net_bps": 148.14023419439542,
-        "best_net_bps": 552.4782608695649
+        "best_net_bps": 493.7269312249198
       },
       "status": "REJECTED_TRANSFER_OR_IDENTITY_GATE"
     },
@@ -685,17 +637,65 @@
       },
       "status": "REJECTED_TRANSFER_OR_IDENTITY_GATE"
     },
+    "HBAR|HTX|OKX": {
+      "base": "HBAR",
+      "venue_a": "HTX",
+      "venue_b": "OKX",
+      "entry_z": 3.0,
+      "holdout": {
+        "n": 5,
+        "positive_pct": 100.0,
+        "median_net_bps": 192.1470369325545,
+        "mean_net_bps": 318.22457831321435,
+        "aggregate_net_bps": 1591.1228915660718,
+        "worst_net_bps": 148.14023419439542,
+        "best_net_bps": 552.4782608695649
+      },
+      "status": "REJECTED_TRANSFER_OR_IDENTITY_GATE"
+    },
+    "APT|HTX|MEXC": {
+      "base": "APT",
+      "venue_a": "HTX",
+      "venue_b": "MEXC",
+      "entry_z": 2.5,
+      "holdout": {
+        "n": 6,
+        "positive_pct": 100.0,
+        "median_net_bps": 133.56944597442128,
+        "mean_net_bps": 240.80747982502604,
+        "aggregate_net_bps": 1444.8448789501563,
+        "worst_net_bps": 65.41527797980389,
+        "best_net_bps": 529.7063569762478
+      },
+      "status": "REJECTED_TRANSFER_OR_IDENTITY_GATE"
+    },
+    "APT|HTX|OKX": {
+      "base": "APT",
+      "venue_a": "HTX",
+      "venue_b": "OKX",
+      "entry_z": 2.5,
+      "holdout": {
+        "n": 6,
+        "positive_pct": 100.0,
+        "median_net_bps": 112.47142459005539,
+        "mean_net_bps": 227.83068789015033,
+        "aggregate_net_bps": 1366.984127340902,
+        "worst_net_bps": 75.91627711018896,
+        "best_net_bps": 498.12127029271005
+      },
+      "status": "REJECTED_TRANSFER_OR_IDENTITY_GATE"
+    },
     "ICP|HTX|MEXC": {
       "base": "ICP",
       "venue_a": "HTX",
       "venue_b": "MEXC",
       "entry_z": 2.0,
       "holdout": {
-        "n": 10,
+        "n": 9,
         "positive_pct": 100.0,
-        "median_net_bps": 43.95476209005705,
-        "mean_net_bps": 46.628367677677474,
-        "aggregate_net_bps": 466.2836767767747,
+        "median_net_bps": 45.76137603196578,
+        "mean_net_bps": 49.634742014317034,
+        "aggregate_net_bps": 446.7126781288533,
         "worst_net_bps": 15.4506841681617,
         "best_net_bps": 86.26869455006286
       },
@@ -733,19 +733,19 @@
       },
       "status": "REJECTED_TRANSFER_OR_IDENTITY_GATE"
     },
-    "WIF|GATE|MEXC": {
-      "base": "WIF",
-      "venue_a": "GATE",
+    "ADA|BITGET|MEXC": {
+      "base": "ADA",
+      "venue_a": "BITGET",
       "venue_b": "MEXC",
-      "entry_z": 2.5,
+      "entry_z": 2.0,
       "holdout": {
-        "n": 6,
+        "n": 8,
         "positive_pct": 100.0,
-        "median_net_bps": 25.064230681723842,
-        "mean_net_bps": 26.13702663958894,
-        "aggregate_net_bps": 156.82215983753363,
-        "worst_net_bps": 12.801003574873157,
-        "best_net_bps": 42.18353440901538
+        "median_net_bps": 18.218761781958392,
+        "mean_net_bps": 21.37800303177859,
+        "aggregate_net_bps": 171.02402425422872,
+        "worst_net_bps": 3.91250609426622,
+        "best_net_bps": 52.355013574672455
       },
       "status": "REJECTED_TRANSFER_OR_IDENTITY_GATE"
     },
@@ -757,27 +757,11 @@
       "holdout": {
         "n": 5,
         "positive_pct": 100.0,
-        "median_net_bps": 19.608478209097086,
-        "mean_net_bps": 29.820348232654702,
-        "aggregate_net_bps": 149.10174116327352,
+        "median_net_bps": 23.012100217654684,
+        "mean_net_bps": 30.50107263436622,
+        "aggregate_net_bps": 152.5053631718311,
         "worst_net_bps": 12.99647729768919,
         "best_net_bps": 59.04514999801205
-      },
-      "status": "REJECTED_TRANSFER_OR_IDENTITY_GATE"
-    },
-    "ADA|BITGET|MEXC": {
-      "base": "ADA",
-      "venue_a": "BITGET",
-      "venue_b": "MEXC",
-      "entry_z": 3.0,
-      "holdout": {
-        "n": 5,
-        "positive_pct": 100.0,
-        "median_net_bps": 25.894006513845135,
-        "mean_net_bps": 29.56054866263605,
-        "aggregate_net_bps": 147.80274331318026,
-        "worst_net_bps": 16.4216099681285,
-        "best_net_bps": 52.355013574672455
       },
       "status": "REJECTED_TRANSFER_OR_IDENTITY_GATE"
     },
@@ -785,14 +769,14 @@
       "base": "ADA",
       "venue_a": "MEXC",
       "venue_b": "OKX",
-      "entry_z": 3.0,
+      "entry_z": 2.0,
       "holdout": {
-        "n": 5,
-        "positive_pct": 100.0,
-        "median_net_bps": 23.046323853074732,
-        "mean_net_bps": 27.467087338993974,
-        "aggregate_net_bps": 137.33543669496987,
-        "worst_net_bps": 17.640162438938212,
+        "n": 6,
+        "positive_pct": 83.33333333333333,
+        "median_net_bps": 24.769652311752353,
+        "mean_net_bps": 24.085697981540434,
+        "aggregate_net_bps": 144.5141878892426,
+        "worst_net_bps": -1.5981785615011006,
         "best_net_bps": 52.355013574672455
       },
       "status": "REJECTED_TRANSFER_OR_IDENTITY_GATE"
@@ -813,35 +797,19 @@
       },
       "status": "REJECTED_TRANSFER_OR_IDENTITY_GATE"
     },
-    "WIF|GATE|OKX": {
-      "base": "WIF",
-      "venue_a": "GATE",
-      "venue_b": "OKX",
-      "entry_z": 3.0,
-      "holdout": {
-        "n": 5,
-        "positive_pct": 100.0,
-        "median_net_bps": 15.798541568172105,
-        "mean_net_bps": 19.211504937076057,
-        "aggregate_net_bps": 96.05752468538029,
-        "worst_net_bps": 5.4582793011586475,
-        "best_net_bps": 40.467101658613814
-      },
-      "status": "REJECTED_TRANSFER_OR_IDENTITY_GATE"
-    },
-    "WIF|BITGET|OKX": {
-      "base": "WIF",
+    "OP|BITGET|MEXC": {
+      "base": "OP",
       "venue_a": "BITGET",
-      "venue_b": "OKX",
-      "entry_z": 3.0,
+      "venue_b": "MEXC",
+      "entry_z": 2.0,
       "holdout": {
-        "n": 7,
-        "positive_pct": 85.71428571428571,
-        "median_net_bps": 17.300785901405646,
-        "mean_net_bps": 13.643958601549906,
-        "aggregate_net_bps": 95.50771021084934,
-        "worst_net_bps": -5.322480114154445,
-        "best_net_bps": 30.078741141905056
+        "n": 9,
+        "positive_pct": 88.88888888888889,
+        "median_net_bps": 8.357065144589036,
+        "mean_net_bps": 12.29793326910248,
+        "aggregate_net_bps": 110.68139942192231,
+        "worst_net_bps": -6.996898810977616,
+        "best_net_bps": 40.842120911011506
       },
       "status": "REJECTED_TRANSFER_OR_IDENTITY_GATE"
     },
@@ -853,43 +821,59 @@
       "holdout": {
         "n": 4,
         "positive_pct": 100.0,
-        "median_net_bps": 20.56343816388132,
-        "mean_net_bps": 19.939654687558182,
-        "aggregate_net_bps": 79.75861875023273,
-        "worst_net_bps": 14.834419710354965,
-        "best_net_bps": 23.797322712115133
+        "median_net_bps": 23.052116784890085,
+        "mean_net_bps": 26.091969135417422,
+        "aggregate_net_bps": 104.36787654166969,
+        "worst_net_bps": 18.8199654700976,
+        "best_net_bps": 39.443677501791925
       },
       "status": "REJECTED_TRANSFER_OR_IDENTITY_GATE"
     },
-    "OP|BITGET|MEXC": {
-      "base": "OP",
+    "WIF|BITGET|OKX": {
+      "base": "WIF",
       "venue_a": "BITGET",
-      "venue_b": "MEXC",
-      "entry_z": 3.0,
-      "holdout": {
-        "n": 4,
-        "positive_pct": 100.0,
-        "median_net_bps": 11.141901585138204,
-        "mean_net_bps": 16.479020496593034,
-        "aggregate_net_bps": 65.91608198637213,
-        "worst_net_bps": 2.7901579050842216,
-        "best_net_bps": 40.842120911011506
-      },
-      "status": "REJECTED_TRANSFER_OR_IDENTITY_GATE"
-    },
-    "DOT|HTX|OKX": {
-      "base": "DOT",
-      "venue_a": "HTX",
       "venue_b": "OKX",
       "entry_z": 3.0,
       "holdout": {
-        "n": 3,
-        "positive_pct": 66.66666666666667,
-        "median_net_bps": 23.86963084945954,
-        "mean_net_bps": 20.06260845155478,
-        "aggregate_net_bps": 60.18782535466434,
-        "worst_net_bps": -1.240815522504704,
-        "best_net_bps": 37.559010027709505
+        "n": 7,
+        "positive_pct": 85.71428571428571,
+        "median_net_bps": 4.539650182915842,
+        "mean_net_bps": 11.807149176536244,
+        "aggregate_net_bps": 82.65004423575371,
+        "worst_net_bps": -5.322480114154445,
+        "best_net_bps": 30.078741141905056
+      },
+      "status": "REJECTED_TRANSFER_OR_IDENTITY_GATE"
+    },
+    "WIF|GATE|OKX": {
+      "base": "WIF",
+      "venue_a": "GATE",
+      "venue_b": "OKX",
+      "entry_z": 2.0,
+      "holdout": {
+        "n": 4,
+        "positive_pct": 100.0,
+        "median_net_bps": 17.16680107871786,
+        "mean_net_bps": 20.064745779302044,
+        "aggregate_net_bps": 80.25898311720817,
+        "worst_net_bps": 5.4582793011586475,
+        "best_net_bps": 40.467101658613814
+      },
+      "status": "REJECTED_TRANSFER_OR_IDENTITY_GATE"
+    },
+    "WIF|GATE|MEXC": {
+      "base": "WIF",
+      "venue_a": "GATE",
+      "venue_b": "MEXC",
+      "entry_z": 3.0,
+      "holdout": {
+        "n": 2,
+        "positive_pct": 100.0,
+        "median_net_bps": 37.728972340368905,
+        "mean_net_bps": 37.728972340368905,
+        "aggregate_net_bps": 75.45794468073781,
+        "worst_net_bps": 33.27441027172243,
+        "best_net_bps": 42.18353440901538
       },
       "status": "REJECTED_TRANSFER_OR_IDENTITY_GATE"
     },
@@ -899,11 +883,11 @@
       "venue_b": "MEXC",
       "entry_z": 2.0,
       "holdout": {
-        "n": 6,
-        "positive_pct": 66.66666666666667,
-        "median_net_bps": 7.37127950966968,
-        "mean_net_bps": 9.138240146762785,
-        "aggregate_net_bps": 54.829440880576705,
+        "n": 7,
+        "positive_pct": 71.42857142857143,
+        "median_net_bps": 8.248679013350056,
+        "mean_net_bps": 10.187218467262925,
+        "aggregate_net_bps": 71.31052927084048,
         "worst_net_bps": -3.712731046743933,
         "best_net_bps": 24.41785591252014
       },
@@ -931,13 +915,45 @@
       "venue_b": "MEXC",
       "entry_z": 3.0,
       "holdout": {
-        "n": 5,
-        "positive_pct": 60.0,
-        "median_net_bps": 2.7807362673364864,
-        "mean_net_bps": 10.097833356520752,
-        "aggregate_net_bps": 50.48916678260376,
+        "n": 6,
+        "positive_pct": 50.0,
+        "median_net_bps": 0.7781695392444163,
+        "mean_net_bps": 8.210794932292684,
+        "aggregate_net_bps": 49.26476959375611,
         "worst_net_bps": -9.123727687597231,
         "best_net_bps": 38.412373595321725
+      },
+      "status": "REJECTED_TRANSFER_OR_IDENTITY_GATE"
+    },
+    "DOT|HTX|OKX": {
+      "base": "DOT",
+      "venue_a": "HTX",
+      "venue_b": "OKX",
+      "entry_z": 3.0,
+      "holdout": {
+        "n": 4,
+        "positive_pct": 50.0,
+        "median_net_bps": 11.314407663477418,
+        "mean_net_bps": 11.317839990318495,
+        "aggregate_net_bps": 45.27135996127398,
+        "worst_net_bps": -14.91646539339036,
+        "best_net_bps": 37.559010027709505
+      },
+      "status": "REJECTED_TRANSFER_OR_IDENTITY_GATE"
+    },
+    "ADA|HTX|MEXC": {
+      "base": "ADA",
+      "venue_a": "HTX",
+      "venue_b": "MEXC",
+      "entry_z": 2.0,
+      "holdout": {
+        "n": 4,
+        "positive_pct": 100.0,
+        "median_net_bps": 11.491886916728468,
+        "mean_net_bps": 10.678199497140765,
+        "aggregate_net_bps": 42.71279798856306,
+        "worst_net_bps": 1.1763256548629712,
+        "best_net_bps": 18.552698500243153
       },
       "status": "REJECTED_TRANSFER_OR_IDENTITY_GATE"
     },
@@ -945,31 +961,15 @@
       "base": "DOT",
       "venue_a": "MEXC",
       "venue_b": "OKX",
-      "entry_z": 2.5,
+      "entry_z": 3.0,
       "holdout": {
-        "n": 5,
+        "n": 3,
         "positive_pct": 100.0,
-        "median_net_bps": 7.793929095545806,
-        "mean_net_bps": 9.814654805335087,
-        "aggregate_net_bps": 49.073274026675435,
-        "worst_net_bps": 3.2406097858322127,
+        "median_net_bps": 10.321411803220691,
+        "mean_net_bps": 12.679578381765806,
+        "aggregate_net_bps": 38.038735145297416,
+        "worst_net_bps": 4.7830728617053495,
         "best_net_bps": 22.934250480371375
-      },
-      "status": "REJECTED_TRANSFER_OR_IDENTITY_GATE"
-    },
-    "DOT|GATE|MEXC": {
-      "base": "DOT",
-      "venue_a": "GATE",
-      "venue_b": "MEXC",
-      "entry_z": 2.5,
-      "holdout": {
-        "n": 5,
-        "positive_pct": 100.0,
-        "median_net_bps": 4.653404806624273,
-        "mean_net_bps": 5.9099722103619685,
-        "aggregate_net_bps": 29.54986105180984,
-        "worst_net_bps": 2.855547803879901,
-        "best_net_bps": 11.459821616270268
       },
       "status": "REJECTED_TRANSFER_OR_IDENTITY_GATE"
     },
@@ -977,7 +977,7 @@
       "base": "FIL",
       "venue_a": "BITGET",
       "venue_b": "MEXC",
-      "entry_z": 2.0,
+      "entry_z": 2.5,
       "holdout": {
         "n": 8,
         "positive_pct": 87.5,
@@ -989,19 +989,19 @@
       },
       "status": "REJECTED_TRANSFER_OR_IDENTITY_GATE"
     },
-    "APT|GATE|MEXC": {
-      "base": "APT",
+    "DOT|GATE|MEXC": {
+      "base": "DOT",
       "venue_a": "GATE",
       "venue_b": "MEXC",
-      "entry_z": 2.5,
+      "entry_z": 3.0,
       "holdout": {
-        "n": 7,
-        "positive_pct": 71.42857142857143,
-        "median_net_bps": 6.537239371740476,
-        "mean_net_bps": 3.4523515316715288,
-        "aggregate_net_bps": 24.1664607217007,
-        "worst_net_bps": -9.165548139886205,
-        "best_net_bps": 11.740255106591967
+        "n": 3,
+        "positive_pct": 100.0,
+        "median_net_bps": 2.8802434754254023,
+        "mean_net_bps": 5.731870965191857,
+        "aggregate_net_bps": 17.19561289557557,
+        "worst_net_bps": 2.855547803879901,
+        "best_net_bps": 11.459821616270268
       },
       "status": "REJECTED_TRANSFER_OR_IDENTITY_GATE"
     },
@@ -1009,7 +1009,7 @@
       "base": "ARB",
       "venue_a": "GATE",
       "venue_b": "MEXC",
-      "entry_z": 2.0,
+      "entry_z": 2.5,
       "holdout": {
         "n": 2,
         "positive_pct": 50.0,
@@ -1034,6 +1034,22 @@
         "aggregate_net_bps": 15.659653962316455,
         "worst_net_bps": 1.359517136960065,
         "best_net_bps": 14.30013682535639
+      },
+      "status": "REJECTED_TRANSFER_OR_IDENTITY_GATE"
+    },
+    "APT|MEXC|OKX": {
+      "base": "APT",
+      "venue_a": "MEXC",
+      "venue_b": "OKX",
+      "entry_z": 2.0,
+      "holdout": {
+        "n": 7,
+        "positive_pct": 57.142857142857146,
+        "median_net_bps": 1.8503781722983064,
+        "mean_net_bps": 1.9863337931077696,
+        "aggregate_net_bps": 13.904336551754387,
+        "worst_net_bps": -7.6924533259887475,
+        "best_net_bps": 12.099764386635435
       },
       "status": "REJECTED_TRANSFER_OR_IDENTITY_GATE"
     },
@@ -1066,38 +1082,6 @@
         "aggregate_net_bps": 12.307139166314158,
         "worst_net_bps": -11.152905198778619,
         "best_net_bps": 23.460044365092777
-      },
-      "status": "REJECTED_TRANSFER_OR_IDENTITY_GATE"
-    },
-    "APT|MEXC|OKX": {
-      "base": "APT",
-      "venue_a": "MEXC",
-      "venue_b": "OKX",
-      "entry_z": 2.0,
-      "holdout": {
-        "n": 6,
-        "positive_pct": 50.0,
-        "median_net_bps": 1.794031549030496,
-        "mean_net_bps": 2.0089930632426802,
-        "aggregate_net_bps": 12.05395837945608,
-        "worst_net_bps": -7.6924533259887475,
-        "best_net_bps": 12.099764386635435
-      },
-      "status": "REJECTED_TRANSFER_OR_IDENTITY_GATE"
-    },
-    "APT|BITGET|MEXC": {
-      "base": "APT",
-      "venue_a": "BITGET",
-      "venue_b": "MEXC",
-      "entry_z": 3.0,
-      "holdout": {
-        "n": 2,
-        "positive_pct": 100.0,
-        "median_net_bps": 4.588838740790447,
-        "mean_net_bps": 4.588838740790447,
-        "aggregate_net_bps": 9.177677481580893,
-        "worst_net_bps": 2.8007645739607554,
-        "best_net_bps": 6.376912907620138
       },
       "status": "REJECTED_TRANSFER_OR_IDENTITY_GATE"
     }
