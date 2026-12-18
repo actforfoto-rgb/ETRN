@@ -2,36 +2,6 @@
   "method": "Per-route chronological 70/30 split; z threshold selected on train only. Non-HTX venues. Both venue candles require positive volume.",
   "routes": [
     {
-      "base": "DOT",
-      "venue_a": "BITGET",
-      "venue_b": "GATE",
-      "selected_entry_z": 2.0,
-      "train_score": 2.457343233941483,
-      "cutoff_ts": 1796623200000,
-      "unique_events": 7,
-      "train": {
-        "n": 4,
-        "positive_pct": 100.0,
-        "median_net_bps": 1.2286716169707415,
-        "mean_net_bps": 1.2359302614714816,
-        "aggregate_net_bps": 4.943721045885926,
-        "worst_net_bps": 0.4875910360868936,
-        "best_net_bps": 1.9987867758575497
-      },
-      "holdout": {
-        "n": 3,
-        "positive_pct": 100.0,
-        "median_net_bps": 6.548979808133101,
-        "mean_net_bps": 7.0315602618857405,
-        "aggregate_net_bps": 21.09468078565722,
-        "worst_net_bps": 6.231524732313066,
-        "best_net_bps": 8.314176245211055
-      },
-      "holdout_pass": true,
-      "stress5_pass": true,
-      "source": "60d_non_htx_active_candles"
-    },
-    {
       "base": "OP",
       "venue_a": "BITGET",
       "venue_b": "GATE",
@@ -59,6 +29,36 @@
       },
       "holdout_pass": true,
       "stress5_pass": false,
+      "source": "60d_non_htx_active_candles"
+    },
+    {
+      "base": "DOT",
+      "venue_a": "BITGET",
+      "venue_b": "GATE",
+      "selected_entry_z": 2.0,
+      "train_score": 3.668721756935936,
+      "cutoff_ts": 1797483600000,
+      "unique_events": 8,
+      "train": {
+        "n": 5,
+        "positive_pct": 100.0,
+        "median_net_bps": 1.6407022478082425,
+        "mean_net_bps": 2.651579458219396,
+        "aggregate_net_bps": 13.257897291096981,
+        "worst_net_bps": 0.4875910360868936,
+        "best_net_bps": 8.314176245211055
+      },
+      "holdout": {
+        "n": 3,
+        "positive_pct": 100.0,
+        "median_net_bps": 6.231524732313066,
+        "mean_net_bps": 5.714921902943643,
+        "aggregate_net_bps": 17.144765708830928,
+        "worst_net_bps": 4.364261168384761,
+        "best_net_bps": 6.548979808133101
+      },
+      "holdout_pass": true,
+      "stress5_pass": true,
       "source": "60d_non_htx_active_candles"
     },
     {
